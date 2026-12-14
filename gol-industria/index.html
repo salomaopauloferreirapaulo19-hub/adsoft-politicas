@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade – GOL Indústria</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; color: #1e293b; max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.7rem; } h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .meta { color: #64748b; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>Política de Privacidade</h1>
+<p class="meta">Aplicativo <strong>GOL Indústria</strong> · Adsoft · Última atualização: 14 de dezembro de 2026</p>
+
+<p>Esta política explica quais dados o aplicativo GOL Indústria ("aplicativo") usa e como são tratados. O aplicativo é usado por empresas clientes da Adsoft para acompanhar e registrar a produção (ordens de produção, fases, apontamentos e lotes) e para planejar a produção e a carga a partir dos pedidos de venda, no sistema GolERP da própria empresa.</p>
+
+<h2>1. Dados que o aplicativo usa</h2>
+<ul>
+  <li><strong>Credenciais de acesso (e-mail e senha):</strong> informadas no login e enviadas ao servidor do GolERP da sua empresa para autenticação.</li>
+  <li><strong>Identificação do usuário e da filial:</strong> nome, e-mail, foto do cadastro de colaborador, filial e permissões de acesso, retornados pelo GolERP para o funcionamento do aplicativo. O nome do usuário fica registrado no GolERP como autor dos apontamentos e das ordens criadas.</li>
+  <li><strong>Dados de produção:</strong> ordens de produção, fases, apontamentos, insumos, lotes, produtos, calendários e armazéns, lidos e gravados no GolERP da sua empresa.</li>
+  <li><strong>Pedidos de venda e clientes:</strong> para o planejamento da produção e a montagem de carga, o aplicativo lê do GolERP os pedidos de venda, o nome do cliente e o endereço de entrega (com as coordenadas do cadastro, quando existem). Quando falta a coordenada, o endereço é consultado pela busca de endereços do próprio GolERP. Os veículos de carga vêm do cadastro do GolERP.</li>
+  <li><strong>Token de notificação:</strong> se o aviso de produção concluída estiver ligado, o aplicativo registra o aparelho no serviço de notificações da Adsoft com o token de notificação do aparelho, o usuário (pelo login do GolERP), a filial, a plataforma (Android ou iOS) e a preferência de aviso. O aviso é entregue pelo Firebase Cloud Messaging, do Google.</li>
+  <li><strong>Licenciamento:</strong> CNPJ, identificador da filial, identificador do aparelho e a lista de filiais da empresa (identificador, CNPJ, razão social e nome fantasia), enviados ao serviço de licenças da Adsoft para verificar se o uso está autorizado. A senha não é enviada a esse serviço.</li>
+</ul>
+<p>O aplicativo <strong>não</strong> usa a localização do aparelho e <strong>não</strong> acessa fotos, contatos ou o microfone.</p>
+
+<h2>2. Para que usamos</h2>
+<p>Exclusivamente para o funcionamento do aplicativo: autenticar o usuário, mostrar e registrar a produção da empresa, planejar a produção e a carga dos pedidos, gerar o PDF da montagem de carga, avisar quando uma produção é concluída e verificar a licença de uso. Não usamos os dados para publicidade, perfilamento ou venda a terceiros, e não fazemos rastreamento entre aplicativos ou sites.</p>
+
+<h2>3. Dados guardados no aparelho</h2>
+<ul>
+  <li>A sessão fica na memória de sessão do aplicativo e é descartada ao encerrar.</li>
+  <li>A última montagem de carga (pedidos e itens escolhidos, por filial), o veículo escolhido para cada rota e preferências (por exemplo, o tema, os filtros e o aviso de produção concluída) ficam armazenados somente no aparelho.</li>
+  <li>Se você ativar o <strong>login por biometria</strong>, as credenciais ficam no cofre seguro do sistema (Keychain no iOS, Keystore no Android) e só são liberadas após a verificação de Face ID, Touch ID ou digital. O aplicativo não tem acesso à sua biometria, que é tratada pelo sistema operacional.</li>
+</ul>
+
+<h2>4. Permissões do aparelho</h2>
+<ul>
+  <li><strong>Notificações:</strong> usadas para o aviso de produção concluída. Você pode desligar o aviso nas Configurações do aplicativo ou do aparelho.</li>
+  <li><strong>Face ID / biometria:</strong> usada apenas para destravar o login no aparelho, se você ativar.</li>
+  <li><strong>Câmera:</strong> usada só para ler códigos de barras, quando você abre o leitor. Nenhuma imagem é guardada ou enviada.</li>
+  <li><strong>Mapas e compartilhar:</strong> o aplicativo só abre o mapa da rota ou compartilha o PDF da montagem de carga quando você toca no botão; o que acontece depois é feito por você, no aplicativo escolhido.</li>
+</ul>
+
+<h2>5. Compartilhamento</h2>
+<p>Os dados de login, de produção e de pedidos trafegam apenas entre o aparelho e os servidores do GolERP da sua empresa. O serviço de licenças da Adsoft recebe só os dados do item "Licenciamento". O serviço de notificações da Adsoft recebe só os dados do item "Token de notificação" e envia o aviso pelo Firebase Cloud Messaging, do Google, que entrega a mensagem ao aparelho (número da ordem de produção, produto e quantidade). Não compartilhamos dados com redes de anúncios, ferramentas de análise ou outros terceiros. O aplicativo não contém SDKs de publicidade ou de métricas.</p>
+
+<h2>6. Segurança</h2>
+<p>A comunicação com os servidores usa conexão segura (HTTPS). Senhas e tokens de acesso não são gravados em armazenamento comum do aparelho.</p>
+
+<h2>7. Retenção e exclusão</h2>
+<p>Os dados de produção e de pedidos pertencem à empresa cliente e seguem as regras de retenção do GolERP dela. O registro do aparelho no serviço de notificações é removido ao sair da conta; desligar o aviso só para o envio. Os dados locais do aparelho são removidos ao limpar os dados do aplicativo ou desinstalá-lo. Para solicitar acesso, correção ou exclusão de dados pessoais (LGPD), entre em contato pelo endereço abaixo; quando os dados estiverem no GolERP da sua empresa, o pedido também será direcionado ao administrador dela.</p>
+
+<h2>8. Crianças</h2>
+<p>O aplicativo é de uso profissional e não é direcionado a menores de 18 anos.</p>
+
+<h2>9. Alterações</h2>
+<p>Esta política pode ser atualizada. A data da última atualização fica no topo da página.</p>
+
+<h2>10. Contato</h2>
+<p>Adsoft · <a href="https://adsoft.com.br/">adsoft.com.br</a><br>
+E-mail para assuntos de privacidade: <strong>paulosalomao@adsoft.com.br</strong></p>
+</body>
+</html>
